@@ -1,0 +1,6 @@
+Flask==3.0.3
+opencv-python==4.10.0.84
+numpy>=1.26.4
+pandas>=2.2.2
+# Matplotlib is optional. It is skipped on Python 3.14 to avoid ft2font import error.
+matplotlib>=3.9.0; python_version < "3.14"
